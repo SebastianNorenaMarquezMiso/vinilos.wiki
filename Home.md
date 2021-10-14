@@ -7,11 +7,19 @@
 
 **ACUERDOS**
 
-|       | |
+
 | ----------- | ----------- |
 | 1      | Llegar puntualmente cumplidamente a las reuniones.      |
 | 2   | Nos reuniremos todos martes y jueves a las 7:30pm para seguimiento de las tareas, para las entregas se tendrá una reunión donde se verificará toda la entrega en grupo.       |
 | 3  | Si se tienen inconvenientes para asistir se debe avisar con tiempo para mover las reuniones.     |
 | 4  | Estar siempre en constante comunicación, si se tienen inconvenientes para entregar alguna tarea asistir se debe avisar con tiempo para poder apoyar en grupo para solucionar el inconveniente.       |
 | 5  | Responsabilidad en el cumplimiento de las tareas.      |
+
+**METODOLOGÍA** SCRUM-BAN:
+| ----------- | ----------- |
+| 1      | Realizar reuniones de seguimiento dos veces por semana (daily)      |
+| 2      | Se establecerán reuniones de planeación donde se asignarán tareas a cada miembro del equipo (planeación)      |
+| 3      | Atreves de un tablero se reflejará el trabajo de cada miembro del equipo      |
+| 4      | El flujo de trabajo para versionamiento va a ser GitFlow      |
+| 5      | Nos reuniremos todos martes y jueves a las 7:30pm para seguimiento de las tareas, para las entregas se tendrá una reunión donde se verificará toda la entrega en grupo vía meet.     |
 
