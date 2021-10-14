@@ -7,7 +7,7 @@
 
 **ACUERDOS**
 
-
+|       | |
 | ----------- | ----------- |
 | 1      | Llegar puntualmente cumplidamente a las reuniones.      |
 | 2   | Nos reuniremos todos martes y jueves a las 7:30pm para seguimiento de las tareas, para las entregas se tendrá una reunión donde se verificará toda la entrega en grupo.       |
@@ -16,6 +16,7 @@
 | 5  | Responsabilidad en el cumplimiento de las tareas.      |
 
 **METODOLOGÍA** SCRUM-BAN:
+|       | |
 | ----------- | ----------- |
 | 1      | Realizar reuniones de seguimiento dos veces por semana (daily)      |
 | 2      | Se establecerán reuniones de planeación donde se asignarán tareas a cada miembro del equipo (planeación)      |
