@@ -1,1 +1,7 @@
-Welcome to the vinilos wiki! Inception
+## Inception
+
+### Planeación
+
+### Diseño UX/UI
+
+### Retrospectiva
