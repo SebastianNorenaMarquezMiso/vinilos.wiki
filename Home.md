@@ -15,6 +15,15 @@
 | 4  | Estar siempre en constante comunicación, si se tienen inconvenientes para entregar alguna tarea asistir se debe avisar con tiempo para poder apoyar en grupo para solucionar el inconveniente.       |
 | 5  | Responsabilidad en el cumplimiento de las tareas.      |
 
+**REUNIONES**
+| DIA       | Hora |
+| ----------- | ----------- |
+| Lunes   | 7:30-8:30      |
+| Martes  | 7:30-8:30        |
+| Jueves  | 7:30-8:30      |
+
+
+
 **METODOLOGÍA** SCRUM-BAN:
 |       | |
 | ----------- | ----------- |
