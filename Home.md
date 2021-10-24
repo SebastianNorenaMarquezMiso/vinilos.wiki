@@ -27,7 +27,7 @@
 **METODOLOGÍA** SCRUM-BAN:
 |       | |
 | ----------- | ----------- |
-| 1      | Realizar reuniones de seguimiento dos veces por semana (daily)      |
+| 1      | Realizar reuniones de seguimiento dos veces por semana (daily) sólo una será grabada     |
 | 2      | Se establecerán reuniones de planeación donde se asignarán tareas a cada miembro del equipo (planeación)      |
 | 3      | A través de un tablero se reflejará el trabajo de cada miembro del equipo      |
 | 4      | El flujo de trabajo para versionamiento va a ser GitFlow      |
