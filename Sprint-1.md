@@ -6,4 +6,4 @@
 
 > [Vinilos Apk - Sprint 1](https://github.com/SebastianNorenaMarquezMiso/vinilos/blob/develop/app/release/app-vinilos.apk)
 
-> [Pruebas e2e](https://github.com/SebastianNorenaMarquezMiso/vinilos/tree/develop/app/src/androidTest/java/com/uniandes/vinilosapplication/ui/activities)
+> [Pruebas e2e - Sprint 1](https://github.com/SebastianNorenaMarquezMiso/vinilos/tree/develop/app/src/androidTest/java/com/uniandes/vinilosapplication/ui/activities)
