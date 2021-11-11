@@ -15,3 +15,6 @@
 > [Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EZc1Zrb9eCRGgF124xCODGQBoPKuTqQTp5dQql2hrvnRRQ?e=HhBk4T)
 
 > [Pruebas e2e - Sprint 1](https://github.com/SebastianNorenaMarquezMiso/vinilos/tree/develop/app/src/androidTest/java/com/uniandes/vinilosapplication/ui/activities)
+
+### Retrospectiva Sprint 1
+> [Retrospectiva](https://easyretro.io/publicboard/MpNIgFmIxcXSIJh52FCNkP8iCI63/42c24bd7-0458-4fc7-8a54-b697d85f34ee)
