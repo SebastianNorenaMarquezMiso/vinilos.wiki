@@ -9,6 +9,7 @@
 
 ***
 ### Pruebas e2e
+> [Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EZc1Zrb9eCRGgF124xCODGQBoPKuTqQTp5dQql2hrvnRRQ?e=G6RpCD)
 
 ***
 ### Retrospectiva Sprint 2
