@@ -8,8 +8,10 @@
 ### APK Vinilos App
 
 ***
-### Pruebas e2e
+### Pruebas e2e y Estrés
 > [Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EZc1Zrb9eCRGgF124xCODGQBoPKuTqQTp5dQql2hrvnRRQ?e=G6RpCD)
+> [Pruebas e2e del Sprint 2] (https://github.com/SebastianNorenaMarquezMiso/vinilos/tree/develop/app/src/androidTest/java/com/uniandes/vinilosapplication/ui/activities)
+> [Pruebas Estrés con Monkey](https://uniandes-my.sharepoint.com/personal/s_norenam_uniandes_edu_co/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fs_norenam_uniandes_edu_co%2FDocuments%2Fmonkey%2Emov&parent=%2Fpersonal%2Fs_norenam_uniandes_edu_co%2FDocuments)
 
 ***
 ### Retrospectiva Sprint 2
