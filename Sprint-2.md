@@ -6,6 +6,7 @@
 
 ***
 ### APK Vinilos App
+> [APK Vinilos v2.0](https://github.com/SebastianNorenaMarquezMiso/vinilos/blob/main/app/release/app-vinilos.apk)
 
 ***
 ### Pruebas e2e y Estrés
