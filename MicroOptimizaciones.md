@@ -9,3 +9,5 @@ Adjuntamos evidencias
 [Evidencia 2](https://uniandes-my.sharepoint.com/:i:/g/personal/z_alarcon_uniandes_edu_co/ERflgeFj5ltFgINMuiodfvsBz3tlNJSwWu90UIaMpx6aPg?e=iyoTen)
 
 [Evidencia 3](https://uniandes-my.sharepoint.com/:i:/g/personal/z_alarcon_uniandes_edu_co/ERZYJ17hBPJDtSnu2yMKkDEBwYEjAd-xgGq4Wg9dnIkQjQ?e=y7hJOJ)
+
+Además, se resolvieron los lint de accesibilidad y de código estático
