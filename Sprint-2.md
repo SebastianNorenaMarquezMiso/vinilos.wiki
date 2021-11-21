@@ -3,6 +3,7 @@
 ### Daily Meeting
 > [Daily 5: Sprint 2 Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/z_alarcon_uniandes_edu_co/EeUu1u8bWFdJqTXhoqe4pasBJtnotAqPp17Hy6HDmN46OQ?e=WDolgM)
 
+> [Daily 6: Sprint 2 Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_cardenas3388_uniandes_edu_co/ES8oHoSiBYpEkG55Bpnx9a4BwwJM-bdMhllpagsKLZZU2g?e=NezLO8)
 
 ***
 ### APK Vinilos App
