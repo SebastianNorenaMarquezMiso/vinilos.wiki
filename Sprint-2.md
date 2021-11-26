@@ -21,3 +21,4 @@
 
 ***
 ### Retrospectiva Sprint 2
+> [Retrospectiva](https://easyretro.io/publicboard/MpNIgFmIxcXSIJh52FCNkP8iCI63/54fa213b-275d-4bca-9d21-545d656a584a)
