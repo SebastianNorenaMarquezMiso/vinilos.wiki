@@ -17,7 +17,7 @@
 
 > [Pruebas Estrés con Monkey](https://github.com/SebastianNorenaMarquezMiso/vinilos/wiki/Pruebas-de-Estrés)
 
-> [MicroOptimizaciones](https://github.com/SebastianNorenaMarquezMiso/vinilos/wiki/MicroOptimizaciones)
+> [Optimizaciones](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EQRliTJVA9dAiryemdudOg0BJYn7K28pbde0cRABGAo5mg?e=lTTUk6)
 
 ***
 ### Retrospectiva Sprint 3
