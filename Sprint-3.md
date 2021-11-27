@@ -11,7 +11,7 @@
 
 ***
 ### Pruebas e2e y Estrés
-> [Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EZc1Zrb9eCRGgF124xCODGQBoPKuTqQTp5dQql2hrvnRRQ?e=G6RpCD)
+> [Estrategias de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/z_alarcon_uniandes_edu_co/EWG3oulk3chHlwf4tZqkRREB9BD9L1Eu8Sn0m1iETAdhKw?e=bZe4YQ)
 
 > [Pruebas e2e](https://github.com/SebastianNorenaMarquezMiso/vinilos/tree/develop/app/src/androidTest/java/com/uniandes/vinilosapplication/ui/activities)
 
