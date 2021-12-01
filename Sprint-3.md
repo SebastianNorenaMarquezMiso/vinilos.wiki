@@ -22,3 +22,7 @@
 ***
 ### Retrospectiva Sprint 3
 > 
+
+***
+### Pruebas de accesibilidad
+> [Pruebas de accesibilidad](https://uniandes-my.sharepoint.com/:v:/g/personal/ja_cardenas3388_uniandes_edu_co/EUyhWhjzq99HvJFai8x73jABIcxLzJtVOyC9Im7G7b4Wvw?e=8NWk3z)
