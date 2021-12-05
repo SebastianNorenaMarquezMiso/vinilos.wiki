@@ -21,7 +21,7 @@
 
 ***
 ### Retrospectiva Sprint 3
-> 
+> [Retrospectiva](https://easyretro.io/publicboard/Yv5SCv2Jj5fHCApnCruWzJw4KAV2/db4407cb-200e-4e41-a40f-4be767e60ba1)
 
 ***
 ### Pruebas de accesibilidad
